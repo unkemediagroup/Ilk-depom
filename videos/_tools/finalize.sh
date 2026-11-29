@@ -3,7 +3,7 @@
 # usage: finalize.sh in.mp4 out.mp4      (keeps source fps; 60 fps sources stay 60)
 set -e
 IN="$1"; OUT="$2"
-FPS=$(ffprobe -v error -select_streams v -show_entries stream=r_frame_rate -of csv=p=0 "$IN")
+FPS=$(ffprobe -v error -select_streams v:0 -show_entries stream=r_frame_rate -of csv=p=0 "$IN" | head -1 | cut -d, -f1)
 HAS_A=$(ffprobe -v error -select_streams a -show_entries stream=index -of csv=p=0 "$IN" | head -1)
 if [ -z "$HAS_A" ]; then echo "WARNING: $IN has NO audio track"; AF=(-an); else
   # two-pass loudness to -14 LUFS / -1 dBTP
