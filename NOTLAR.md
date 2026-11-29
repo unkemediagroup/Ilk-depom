@@ -81,3 +81,10 @@ ve her sağlayıcının kullanım şartlarına uymanız gerekir.
 - 2026-11-27: Shorts kapağı — 11. video "The Silent Power of Consistency" (`brand/cover-drip-1080x1920.png`, damla + kaya). 10. video (Perfect Moment) henüz yapılmadı.
 - 2026-11-27: Shorts kapağı — "Your Comfort Zone Is Your Biggest Enemy" (`brand/cover-comfort-1080x1920.png`, kesikli konfor çemberini kıran AYAZ).
 - 2026-11-28: Shorts kapağı — "Become Someone Your Younger Self Would Admire" (`brand/cover-kid-1080x1920.png`, küçük ve büyük AYAZ).
+- 2026-11-29: YÜKSEK KALİTE seri başladı (kullanıcı ses+metinleri sırayla attı; videolar ses numarasıyla `N.video.mp4` adıyla yollanacak).
+  Render: native 1440×2560 @60fps (main.js'te HQ yaması: setTransform ×4/3, tam-kare drawImage'lar W,H ile) + finalize.sh.
+  Sıra → film klasörü (lemo-opuscar/films/): 1 vanish (Disappear 6 Months), 2 silence (Why Silence Makes You Dangerous),
+  3 nice (Dark Side of Being Too Nice), 4 detach (How to Detach), 5 zone (Comfort Zone Will Kill Your Dreams),
+  6 emotions (Master Your Emotions), 7 plans (Stop Telling People Your Plans), 8 lonely (Lonely Path to Success),
+  9 three (3 Habits Destroying Your Potential), 10 behind (Why You Always Feel Behind), 11 growth (Obsessed With Your Own Growth),
+  12 pain (Pain Is the Price of Greatness), 13 ninety (Unrecognizable in 90 Days).
