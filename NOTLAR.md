@@ -91,3 +91,4 @@ ve her sağlayıcının kullanım şartlarına uymanız gerekir.
 - 2026-11-29: `videos/vanish/1.video.mp4` — "Disappear for 6 Months and Rebuild Yourself" (37 sn, 1440×2560 60fps, AYAZ kırmızı).
 - 2026-11-29: `videos/silence/2.video.mp4` — "Why Silence Makes You Dangerous" (38 sn, 1440×2560 60fps, AYAZ kırmızı).
 - 2026-11-29: `videos/nice/3.video.mp4` — "The Dark Side of Being Too Nice" (35 sn, 1440×2560 60fps, AYAZ kırmızı).
+- 2026-11-29: `videos/detach/4.video.mp4` — "How to Detach From Everything" (34 sn, 1440×2560 60fps, AYAZ kırmızı).
