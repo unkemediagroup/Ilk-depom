@@ -90,3 +90,4 @@ ve her sağlayıcının kullanım şartlarına uymanız gerekir.
   12 pain (Pain Is the Price of Greatness), 13 ninety (Unrecognizable in 90 Days), 14 perfect (Stop Waiting for the Perfect Moment), 15 notcaring (The Art of Not Caring), 16 excuses (Kill Your Excuses), 17 overthink (Why Smart People Overthink), 18 selfcontrol (Self-Respect Starts With Self-Control), 19 outwork (Outwork Your Self-Doubt), 20 truth20 (The Harsh Truth About Your 20s).
 - 2026-11-29: `videos/vanish/1.video.mp4` — "Disappear for 6 Months and Rebuild Yourself" (37 sn, 1440×2560 60fps, AYAZ kırmızı).
 - 2026-11-29: `videos/silence/2.video.mp4` — "Why Silence Makes You Dangerous" (38 sn, 1440×2560 60fps, AYAZ kırmızı).
+- 2026-11-29: `videos/nice/3.video.mp4` — "The Dark Side of Being Too Nice" (35 sn, 1440×2560 60fps, AYAZ kırmızı).
