@@ -103,3 +103,4 @@ ve her sağlayıcının kullanım şartlarına uymanız gerekir.
 - 2026-11-30: `videos/pain/12.video.mp4` — "Pain Is the Price of Greatness" (32 sn, 1440×2560 60fps, AYAZ kırmızı).
 - 2026-11-30: `videos/ninety/13.video.mp4` — "How to Become Unrecognizable in 90 Days" (35 sn, 1440×2560 60fps, AYAZ kırmızı).
 - 2026-11-30: `videos/perfect/14.video.mp4` — "Stop Waiting for the Perfect Moment" (32 sn, 1440×2560 60fps, AYAZ kırmızı).
+- 2026-11-30: `videos/notcaring/15.video.mp4` — "The Art of Not Caring" (31 sn, 1440×2560 60fps, AYAZ kırmızı).
