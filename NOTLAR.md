@@ -108,3 +108,4 @@ ve her sağlayıcının kullanım şartlarına uymanız gerekir.
 - 2026-11-30: `videos/overthink/17.video.mp4` — "Why Smart People Overthink Everything" (33 sn, 1440×2560 60fps, AYAZ kırmızı).
 
 - 2026-11-30: HQ serisi 1–20 kapakları `brand/kapaklar/N.kapak.png` (1080×1920; kaynak `brand/covers2.js` → `thumbs2.html`, render `node brand/render2.cjs brand/kapaklar 1-20`). Her kapakta konuya özgü ayrı metafor.
+- 2026-11-30: `videos/selfcontrol/18.video.mp4` — "Self-Respect Starts With Self-Control" (32 sn, 1440×2560 60fps, AYAZ kırmızı).
