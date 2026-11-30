@@ -1,5 +1,5 @@
 <!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="fonts.css"><style>body{margin:0;background:#111}</style></head>
-<body><canvas id="nobody" width="1080" height="1920"></canvas><canvas id="discipline" width="1080" height="1920"></canvas><canvas id="twenties" width="1080" height="1920"></canvas><canvas id="compare" width="1080" height="1920"></canvas><canvas id="alone" width="1080" height="1920"></canvas><canvas id="oneyear" width="1080" height="1920"></canvas><canvas id="habits" width="1080" height="1920"></canvas><canvas id="early" width="1080" height="1920"></canvas><canvas id="fear" width="1080" height="1920"></canvas><canvas id="drip" width="1080" height="1920"></canvas><canvas id="comfort" width="1080" height="1920"></canvas><canvas id="kid" width="1080" height="1920"></canvas>
+<body><canvas id="nobody" width="1080" height="1920"></canvas><canvas id="discipline" width="1080" height="1920"></canvas><canvas id="twenties" width="1080" height="1920"></canvas><canvas id="compare" width="1080" height="1920"></canvas><canvas id="alone" width="1080" height="1920"></canvas><canvas id="oneyear" width="1080" height="1920"></canvas><canvas id="habits" width="1080" height="1920"></canvas><canvas id="early" width="1080" height="1920"></canvas><canvas id="fear" width="1080" height="1920"></canvas><canvas id="drip" width="1080" height="1920"></canvas><canvas id="comfort" width="1080" height="1920"></canvas><canvas id="kid" width="1080" height="1920"></canvas><canvas id="results" width="1080" height="1920"></canvas>
 <script type="module">
 import { drawNeon as ayaz, POSE, mixPose, emberGround, sparks } from './ayaz.js';
 const RED = '#ff2a3c', GOLD = '#ffb81f', WHITE = '#f6f7fb';
@@ -236,6 +236,24 @@ await Promise.all(['150px Anton', '700 60px Montserrat'].map(f => document.fonts
   text(g, 'BECOME SOMEONE', 540, 230, 120, WHITE, 16, -.03); text(g, 'YOUR YOUNGER SELF', 540, 390, 118, RED, 40, -.03);
   g.save(); g.translate(540, 600); g.rotate(-.03); g.fillStyle = RED; g.shadowColor = RED; g.shadowBlur = 40; g.fillRect(-420, -72, 840, 144); g.restore();
   text(g, 'WOULD ADMIRE', 540, 600, 128, '#0a0000', 0, -.03);
+}
+{ const g = document.getElementById('results').getContext('2d');
+  g.fillStyle = '#040406'; g.fillRect(0, 0, 1080, 1920);
+  const rg = g.createRadialGradient(540, 1050, 0, 540, 1050, 800); rg.addColorStop(0, 'rgba(255,40,60,.45)'); rg.addColorStop(1, 'rgba(255,40,60,0)'); g.fillStyle = rg; g.fillRect(0, 0, 1080, 1920);
+  // a giant machine of red gears roaring behind him
+  const gear = (x, y, r, n, rot) => { g.save(); g.beginPath(); for (let i = 0; i < n * 2; i++) { const a0 = rot + i / (n * 2) * Math.PI * 2, a1 = rot + (i + 1) / (n * 2) * Math.PI * 2, rr = i % 2 ? r : r * 1.22; g[i ? 'lineTo' : 'moveTo'](x + Math.cos(a0) * rr, y + Math.sin(a0) * rr); g.lineTo(x + Math.cos(a1) * rr, y + Math.sin(a1) * rr); } g.closePath(); g.moveTo(x + r * .35, y); g.arc(x, y, r * .35, 0, 7); g.shadowColor = RED; g.shadowBlur = 40; g.fillStyle = 'rgba(40,6,12,.9)'; g.fill('evenodd'); g.lineWidth = 6; g.strokeStyle = RED; g.stroke(); g.restore(); };
+  gear(540, 1080, 230, 12, .1); gear(220, 860, 140, 8, .3); gear(860, 840, 140, 8, .5);
+  // sound rings of the results blasting outward
+  for (let i = 0; i < 4; i++) { g.strokeStyle = `rgba(255,42,60,${.5 - i * .1})`; g.lineWidth = 5; g.beginPath(); g.arc(540, 1080, 380 + i * 110, -2.6, -.55); g.stroke(); }
+  g.strokeStyle = 'rgba(255,255,255,.3)'; g.lineWidth = 3; g.beginPath(); g.moveTo(0, 1600); g.lineTo(1080, 1600); g.stroke();
+  // grey crowd stunned at the edges
+  [[90, false], [210, false], [870, true], [990, true]].forEach(([x, fl]) => ayaz(g, x, 1600, .55, { ...POSE.stand, lean: -.2, head: -.5, a1: -2.4, a2: -.3 }, { col: CROWD, glow: .4, flip: fl }));
+  // AYAZ, arms crossed, silent
+  emberGround(g, 540, 1600, 1.0, 1, { mode: 'kor' }); ayaz(g, 540, 1600, 1.0, { ...POSE.stand, a1: -.3, a2: -.4, f1: -2.3, f2: -2.4 }, { t: 1, mode: 'kor', glow: 1.8, wind: .5 });
+  sparks(g, 540, 760, .4, { seed: 5, scale: 1.2, n: 110, life: 1.3 }); embers(g, 40, 131, 600, 1700); vignette(g);
+  text(g, 'LET YOUR', 540, 220, 130, WHITE, 16, -.03); text(g, 'RESULTS', 540, 400, 210, RED, 50, -.03);
+  g.save(); g.translate(540, 600); g.rotate(-.03); g.fillStyle = RED; g.shadowColor = RED; g.shadowBlur = 40; g.fillRect(-340, -72, 680, 144); g.restore();
+  text(g, 'SPEAK', 540, 600, 130, '#0a0000', 0, -.03);
 }
 window.READY = true;
 </script></body></html>
