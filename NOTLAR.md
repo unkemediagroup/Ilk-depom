@@ -98,3 +98,4 @@ ve her sağlayıcının kullanım şartlarına uymanız gerekir.
 - 2026-11-30: `videos/plans/7.video.mp4` — "Stop Telling People Your Plans" (33 sn, 1440×2560 60fps, AYAZ kırmızı).
 - 2026-11-30: `videos/lonely/8.video.mp4` — "The Lonely Path to Success" (33 sn, 1440×2560 60fps, AYAZ kırmızı).
 - 2026-11-30: `videos/three/9.video.mp4` — "3 Habits Destroying Your Potential" (38 sn, 1440×2560 60fps, AYAZ kırmızı).
+- 2026-11-30: `videos/behind/10.video.mp4` — "Why You Always Feel Behind in Life" (34 sn, 1440×2560 60fps, AYAZ kırmızı).
