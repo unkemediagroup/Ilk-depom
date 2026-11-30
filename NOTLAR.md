@@ -94,3 +94,4 @@ ve her sağlayıcının kullanım şartlarına uymanız gerekir.
 - 2026-11-29: `videos/detach/4.video.mp4` — "How to Detach From Everything" (34 sn, 1440×2560 60fps, AYAZ kırmızı).
 - 2026-11-30: Shorts kapağı — "Let Your Results Speak" (`brand/cover-results-1080x1920.png`, dişli makine + kollar kavuşmuş AYAZ).
 - 2026-11-30: `videos/zone/5.video.mp4` — "Your Comfort Zone Will Kill Your Dreams" (36 sn, 1440×2560 60fps, AYAZ kırmızı).
+- 2026-11-30: `videos/emotions/6.video.mp4` — "Master Your Emotions or They Will Master You" (36 sn, 1440×2560 60fps, AYAZ kırmızı).
