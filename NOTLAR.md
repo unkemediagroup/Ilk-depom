@@ -71,3 +71,4 @@ ve her sağlayıcının kullanım şartlarına uymanız gerekir.
 - 2026-11-27: petrodollar kapağı: 'HOW DID THE DOLLAR BECOME KING?' + taçlı petrol varili üzerinde yeşil $ etiketi + retro güneş ışınları + OIL SOLD IN / ONLY $ rozeti (covers/petrodollar-cover.png).
 - 2026-11-28: swiss-banks kapağı: 'SWISS BANKS / KEEP IT SECRET' + kırmızı İsviçre bayrağı + altın kilit + Alp silueti + NAME CLASSIFIED / NUMBER ONLY 7409285 rozeti (covers/swiss-banks-cover.png).
 - 2026-11-30: rich-countries kapağı: 'HOW DO THE WEALTHIEST COUNTRIES MAKE MONEY?' + taçlı gelir donut'u (US$/OIL/TAX/RULES) + merkezde altın $ + THE GAME US$+OIL / THEY OWN THE RULES rozeti (covers/rich-countries-cover.png).
+- 2026-12-01: market-crash kapağı: 'WHERE DO BILLIONS GO? NOWHERE' + çöken kırmızı borsa çizgisi + buharlaşan hologram $ + PAPER WEALTH VANISHES / GOLD STAYS rozeti (covers/market-crash-cover.png).
