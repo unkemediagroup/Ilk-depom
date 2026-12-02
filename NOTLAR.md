@@ -112,3 +112,4 @@ ve her sağlayıcının kullanım şartlarına uymanız gerekir.
 - 2026-11-30: `videos/outwork/19.video.mp4` — "Outwork Your Self-Doubt" (30 sn, 1440×2560 60fps, AYAZ kırmızı).
 - 2026-11-30: `videos/truth20/20.video.mp4` — "The Harsh Truth About Your 20s" (33 sn, 1440×2560 60fps, AYAZ kırmızı).
 - 2026-12-01: 1.video yüklenemedi → yükleme uyumlu sürüm `videos/vanish/1.video-yukle.mp4` (yuv420p tv-range, 18 Mbps, faststart, 88 MB; git dışı). Yükleme sorunu olursa bu ayarlarla yeniden kodla.
+- 2026-12-02: Videolar 2–20 üç parçaya bölündü (cümle sonlarından, ~1/3 noktalar): `videos/<film>/N.video part1|part2|part3.mp4` (yuv420p, 24 Mbps; git dışı). Betik: kesim noktaları `voice/words.json`daki cümle sonlarından seçilir. İsimlendirme kullanıcı seçimi: "N.video partK".

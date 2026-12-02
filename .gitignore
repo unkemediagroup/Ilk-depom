@@ -2,3 +2,4 @@
 # Yüksek kalite (1440p60, ~35 Mbps) seri videoları GitHub 100 MB sınırını aşıyor — kullanıcıya dosya olarak gönderilir, repoya girmez
 videos/*/[0-9]*.video.mp4
 videos/*/[0-9]*.video-*.mp4
+videos/*/[0-9]*.video part*.mp4
